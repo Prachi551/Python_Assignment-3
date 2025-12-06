@@ -1,0 +1,32 @@
+[
+    {
+        "title": "You can win",
+        "author": "Shiv Khera",
+        "isbn": "978-93-82951-71-1",
+        "status": "available"
+    },
+    {
+        "title": "The housemaid",
+        "author": "Freida Mcfadden",
+        "isbn": "978-0-143--461159",
+        "status": "available"
+    },
+    {
+        "title": "The Blue Umbrella",
+        "author": "Ruskin Bond",
+        "isbn": "6789989895",
+        "status": "available"
+    },
+    {
+        "title": "The Great Train Journey",
+        "author": "Ruskin Bond",
+        "isbn": "677674588909",
+        "status": "available"
+    },
+    {
+        "title": "A flight of pigeons",
+        "author": "Ruskin bond",
+        "isbn": "67899875433",
+        "status": "available"
+    }
+]
